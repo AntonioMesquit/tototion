@@ -112,7 +112,7 @@ Busca e perguntas com <kbd>⌘</kbd> <kbd>K</kbd>, paleta de IA com <kbd>Ctrl</k
 
 1. Abra o `.dmg` e arraste o **Tototion** para **Aplicativos**.
 2. Abra o Tototion. Se o macOS disser que **não foi possível verificar o desenvolvedor**, vá em **Ajustes do Sistema → Privacidade e Segurança**, role até o aviso do Tototion e clique em **Abrir mesmo assim**.
-3. Na primeira vez, o app pede para conectar sua conta do **Claude** (e, se quiser, o **Nimbus**).
+3. Na primeira vez, o app oferece conectar o **Claude** e o **Nimbus** — os dois são opcionais e dá para conectar depois.
 
 <sub>O aviso aparece porque o app ainda não tem a assinatura paga da Apple. É só na primeira vez.</sub>
 </details>
@@ -123,7 +123,7 @@ Busca e perguntas com <kbd>⌘</kbd> <kbd>K</kbd>, paleta de IA com <kbd>Ctrl</k
 
 1. Abra o `Tototion-Setup.exe`.
 2. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações → Executar assim mesmo**.
-3. Na primeira vez, o app pede para conectar sua conta do **Claude** (e, se quiser, o **Nimbus**).
+3. Na primeira vez, o app oferece conectar o **Claude** e o **Nimbus** — os dois são opcionais e dá para conectar depois.
 </details>
 
 <br>
