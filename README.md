@@ -18,6 +18,8 @@ Escreva, organize, planeje o dia e coloque o Claude para programar — sem troca
 <a href="https://github.com/AntonioMesquit/tototion/releases/latest/download/Tototion-x64.dmg"><img alt="Baixar para Mac com Intel" src="https://img.shields.io/badge/Mac-Intel-22201c?style=for-the-badge&logo=apple&logoColor=white&labelColor=22201c"></a>
 &nbsp;
 <a href="https://github.com/AntonioMesquit/tototion/releases/latest/download/Tototion-Setup.exe"><img alt="Baixar para Windows" src="https://img.shields.io/badge/Windows-10%20e%2011-7c5cff?style=for-the-badge&logo=windows&logoColor=white&labelColor=7c5cff"></a>
+&nbsp;
+<a href="https://github.com/AntonioMesquit/tototion/releases/latest/download/Tototion-x86_64.AppImage"><img alt="Baixar para Linux" src="https://img.shields.io/badge/Linux-AppImage%20e%20.deb-ffc93c?style=for-the-badge&logo=linux&logoColor=22201c&labelColor=ffc93c"></a>
 
 <sub>
 <a href="https://github.com/AntonioMesquit/tototion/releases/latest"><img alt="Versão mais recente" src="https://img.shields.io/github/v/release/AntonioMesquit/tototion?style=flat-square&label=vers%C3%A3o&color=ffc93c&labelColor=22201c"></a>
@@ -101,6 +103,8 @@ Busca e perguntas com <kbd>⌘</kbd> <kbd>K</kbd>, paleta de IA com <kbd>Ctrl</k
 | **Mac com Apple Silicon** (M1, M2, M3, M4…) | `Tototion-arm64.dmg` | [Baixar ↓](https://github.com/AntonioMesquit/tototion/releases/latest/download/Tototion-arm64.dmg) |
 | **Mac com Intel** | `Tototion-x64.dmg` | [Baixar ↓](https://github.com/AntonioMesquit/tototion/releases/latest/download/Tototion-x64.dmg) |
 | **Windows 10 e 11** (64 bits) | `Tototion-Setup.exe` | [Baixar ↓](https://github.com/AntonioMesquit/tototion/releases/latest/download/Tototion-Setup.exe) |
+| **Linux** (qualquer distribuição, x64) | `Tototion-x86_64.AppImage` | [Baixar ↓](https://github.com/AntonioMesquit/tototion/releases/latest/download/Tototion-x86_64.AppImage) |
+| **Ubuntu / Debian** (x64) | `Tototion-amd64.deb` | [Baixar ↓](https://github.com/AntonioMesquit/tototion/releases/latest/download/Tototion-amd64.deb) |
 
 <sub>Não sabe qual é o seu Mac? Menu Apple → <b>Sobre Este Mac</b>: "Chip Apple M…" é Apple Silicon; "Processador Intel…" é Intel. Versões anteriores ficam em <a href="https://github.com/AntonioMesquit/tototion/releases">Releases</a>.</sub>
 
@@ -126,6 +130,21 @@ Busca e perguntas com <kbd>⌘</kbd> <kbd>K</kbd>, paleta de IA com <kbd>Ctrl</k
 3. Na primeira vez, o app oferece conectar o **Claude** e o **Nimbus** — os dois são opcionais e dá para conectar depois.
 </details>
 
+<details>
+<summary><b>Linux</b></summary>
+<br>
+
+**AppImage** (qualquer distribuição)
+1. Dê permissão de execução: `chmod +x Tototion-x86_64.AppImage` (ou Propriedades → Permitir executar como programa).
+2. Abra o arquivo.
+
+**Ubuntu / Debian**
+1. Instale: `sudo apt install ./Tototion-amd64.deb`.
+2. Abra o Tototion pelo menu de aplicativos.
+
+Na primeira vez, o app oferece conectar o **Claude** e o **Nimbus** — os dois são opcionais.
+</details>
+
 <br>
 
 ## Atualizações
@@ -134,6 +153,7 @@ Você instala uma vez. O Tototion procura versões novas sozinho e avisa na barr
 
 - **Windows** — baixa em segundo plano; é só clicar em **Reiniciar** (ou fechar o app, que ele instala).
 - **Mac** — clique em **Baixar**; o app abre o instalador novo, fecha e você arrasta para Aplicativos.
+- **Linux** — o AppImage se atualiza sozinho como no Windows; no .deb, o sistema pede a sua senha para instalar.
 
 Para ver a versão ou procurar agora: **Configurações → Geral → Sobre o Tototion**.
 
@@ -141,7 +161,7 @@ Para ver a versão ou procurar agora: **Configurações → Geral → Sobre o To
 
 ## Requisitos
 
-- **macOS 11** ou mais novo, ou **Windows 10/11** de 64 bits.
+- **macOS 11** ou mais novo, **Windows 10/11** de 64 bits ou **Linux** x64.
 - Para os agentes e a IA: o [**Claude Code**](https://claude.com/claude-code) instalado e uma assinatura do Claude (Pro ou Max). O uso conta no seu plano — sem chave de API à parte.
 - Opcional: uma conta do Tototion para sincronizar e trabalhar com o time, e o **Nimbus** para tarefas e horas.
 
