@@ -32,11 +32,13 @@ Escreva, organize, planeje o dia e coloque o Claude para programar, sem trocar d
 - **Vários agentes ao mesmo tempo**, cada um na sua cópia do projeto. No Duelo, dois fazem a mesma tarefa e você escolhe.
 - **Terminais por projeto**, com o status do Claude Code em cada conversa.
 - **IA nas páginas:** bloco de IA, `@IA` nos comentários e tradução da página inteira.
-- **Mais leve:** o instalador caiu de 199 para 103 MB no Mac e de 158 para 88 MB no Windows.
+- **Mais leve:** o instalador caiu de 200 para 108 MB no Mac e de 158 para 92 MB no Windows.
 
 [Ver tudo o que mudou](https://github.com/AntonioMesquit/tototion/releases/tag/v1.5.0)
 
 > **A sua versão é a 1.3.4?** Ela não avisa que saiu versão nova. [Baixe o instalador](#baixar) e instale por cima, só desta vez. As suas páginas continuam no lugar.
+>
+> **No Windows, a 1.5.0 demora para abrir?** Não espere: [baixe o instalador](#baixar) e instale por cima. A 1.5.1 corrige isso.
 
 <br>
 
